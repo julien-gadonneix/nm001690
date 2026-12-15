@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG at wakeful rest (Karvat et al., 2025)",
-  "description": "Processed single-channel (Cz) EEG from 37 volunteers, each with one continuous eyes-closed wakeful-rest recording of about 136 s sampled at 512 Hz. The data are a BIDS conversion of Dataset II from a study of rhythmic architecture in neural dynamics. They were originally recorded with a 62-electrode g.tec system and re-referenced offline to the earlobes.",
-  "methods_description": "Original recordings were acquired at 512 Hz with a g.tec g.GAMMAcap and g.HIamp amplifier (62 scalp electrodes plus two active earlobe electrodes). The Cz channel was demeaned and re-referenced offline to the average of the earlobe electrodes. It was then converted unchanged to BrainVision float32 format in microvolts.",
+  "description": "Processed single-channel (Cz) EEG from 37 volunteers, each with one continuous eyes-closed wakeful-rest recording of about 136 s sampled at 512 Hz. The data are converted to BIDS (BrainVision format) from the figshare record 'EEG at wakeful rest' and correspond to Dataset II of a study on universal rhythmic architecture and modes of neural dynamics. Recordings were demeaned and re-referenced offline to the earlobe average.",
+  "methods_description": "Original recordings used a g.tec g.GAMMAcap and g.HIamp amplifier (62 scalp electrodes plus two active earlobe electrodes) at 512 Hz. The deposited files are FieldTrip raw structures holding only the Cz channel, demeaned and re-referenced to the earlobe average. They were converted to BrainVision float32 (microvolts) without resampling or filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,12 +26,13 @@
       "term": "eyes closed"
     },
     {
+      "term": "Cz"
+    },
+    {
       "term": "neural oscillations"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "derivative dataset"
     }
   ],
   "related_identifiers": [
@@ -43,7 +44,7 @@
     {
       "identifier": "10.1038/s41467-026-73553-8",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1101/2024.12.05.627113",
@@ -76,7 +77,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "5cf8cf631fe4a34375db659c710cc20be930da1241503fda794af51828428463"
+  "source_hash": "fac682c6dc069d535b31ef1bec4e15071b3a13acf782cc047941401c194a5324"
 }
