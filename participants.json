@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "BIDS label; the number is the participant number of the upstream file name (S<number>.mat)"
+  },
+  "upstream_file": {
+    "Description": "Upstream figshare file this recording was converted from"
+  }
+}

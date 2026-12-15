@@ -1,0 +1,38 @@
+{
+  "Name": "EEG at wakeful rest (Karvat et al., 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Golan Karvat",
+    "Nir Ofir",
+    "Ayelet Landau"
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite the figshare record (https://doi.org/10.6084/m9.figshare.29519639.v1) and the paper (https://doi.org/10.1038/s41467-026-73553-8).",
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.29519639.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.29519639.v1",
+      "Version": "v1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream FieldTrip processing (Karvat, Ofir and Landau)",
+      "Description": "Single-channel (Cz) FieldTrip raw structure, demeaned (history in the .mat), with offline earlobe re-referencing described in the paper for Datasets I-III; deposited as processed data, not raw acquisition output."
+    },
+    {
+      "Name": "NEMAR conversion script (scipy + pybv)",
+      "Description": "Cz samples of each upstream .mat copied unchanged to BrainVision binary float32 (microvolts); no resampling, filtering or other signal change."
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41467-026-73553-8",
+    "https://doi.org/10.1101/2024.12.05.627113",
+    "https://doi.org/10.6084/m9.figshare.29519639.v1"
+  ],
+  "EthicsApprovals": [
+    "All procedures were approved by the institutional review board of the Hebrew University of Jerusalem, and participants provided informed consent."
+  ]
+}

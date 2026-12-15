@@ -1,0 +1,2 @@
+name	type	units	sampling_frequency	description
+Cz	EEG	uV	512	Vertex electrode (10-20), g.tec g.GAMMAcap
