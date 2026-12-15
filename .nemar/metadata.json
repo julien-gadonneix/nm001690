@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Golan Karvat": {
+      "orcid": "0000-0003-4286-9962"
+    },
+    "Nir Ofir": {
+      "orcid": "0000-0002-7937-0172"
+    },
+    "Ayelet Landau": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.29519639.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-026-73553-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1101/2024.12.05.627113",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001690",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001690",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG at wakeful rest (Karvat et al., 2025)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.94 MB (39 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Processed single-channel (Cz) EEG from 37 volunteers, each with one continuous eyes-closed wakeful-rest recording of about 136 s sampled at 512 Hz. The data are a BIDS conversion of Dataset II from a study of rhythmic architecture in neural dynamics, originally recorded with a 62-electrode g.tec system and re-referenced offline to the earlobes. They are provided in BrainVision format as a derivative with no additional filtering or resampling.",
+  "methods_description": "Original recordings used a g.tec g.GAMMAcap and g.HIamp amplifier (62 scalp electrodes plus two earlobe electrodes) sampled at 512 Hz. The Cz channel was demeaned and re-referenced offline to the average of the earlobes, then exported as FieldTrip structures. These were converted unchanged to BrainVision float32 files in microvolts.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "eyes closed"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "Cz electrode"
+    },
+    {
+      "term": "wakeful rest"
+    }
+  ],
+  "source_hash": "5cf8cf631fe4a34375db659c710cc20be930da1241503fda794af51828428463"
+}
