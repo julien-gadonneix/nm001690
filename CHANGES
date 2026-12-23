@@ -1,2 +1,7 @@
+1.0.1 2026-12-23
+  - `.vhdr` resolution of Cz set to 0.0000001 µV (was 0.1) in all 37 headers: the `.eeg` samples are the upstream µV values multiplied by 10^7, so readers decoded values 10^6 too large (receipt in code/receipts).
+  - README: sentence on the stored sample scale corrected.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-12-15
   - Initial BIDS conversion of all 37 Cz recordings of figshare 10.6084/m9.figshare.29519639.v1 (CC-BY-4.0) to BrainVision float32 microvolts.

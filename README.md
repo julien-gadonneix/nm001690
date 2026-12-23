@@ -7,7 +7,7 @@ Processed (derivative) single-channel EEG: one continuous eyes-closed wakeful-re
 ## What is included
 - 37 recordings, `sub-S02` ... `sub-S45`, task `eyesclosedrest` (wakeful rest with eyes closed), 512 Hz, one channel (Cz), each about 136 s; total 1.398 h measured from the sample counts. The `S<number>` label is the participant number in the upstream file name (`S<number>.mat`); the upstream numbers run from 2 to 45 with gaps, and 37 files are present, matching the 37 participants the paper reports for Datasets I-II after exclusions (45 were originally recorded).
 - Every upstream file in the record was converted; none was omitted. The record holds no other files.
-- Data are BrainVision `.eeg/.vhdr/.vmrk`, binary float32, microvolts (the unit given in the upstream header). Samples are the upstream double-precision values written as float32; no resampling or filtering was applied by the conversion.
+- Data are BrainVision `.eeg/.vhdr/.vmrk`, binary float32, microvolts (the unit given in the upstream header). Samples are the upstream double-precision values multiplied by 10^7 and written as float32; the header resolution (0.0000001 µV) scales them back to the upstream microvolts. No resampling or filtering was applied by the conversion.
 - `derivatives/neuralreport/` holds an automated quality-control report generated during curation; it is not upstream data.
 
 ## Processing state of the source (why this is a derivative)
